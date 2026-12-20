@@ -1,0 +1,21 @@
+[
+  {"id": "athletico-pr", "name": "Athletico Paranaense", "short": "CAP", "color": "#e84747"},
+  {"id": "atletico-mg", "name": "Atlético Mineiro", "short": "CAM", "color": "#e8edf2"},
+  {"id": "bahia", "name": "Bahia", "short": "BAH", "color": "#49a5ed"},
+  {"id": "botafogo", "name": "Botafogo", "short": "BOT", "color": "#e8edf2"},
+  {"id": "bragantino", "name": "Red Bull Bragantino", "short": "RBB", "color": "#e84343"},
+  {"id": "ceara", "name": "Ceará", "short": "CEA", "color": "#e8edf2"},
+  {"id": "corinthians", "name": "Corinthians", "short": "COR", "color": "#e8edf2"},
+  {"id": "coritiba", "name": "Coritiba", "short": "CFC", "color": "#50b581"},
+  {"id": "cruzeiro", "name": "Cruzeiro", "short": "CRU", "color": "#4b8ff5"},
+  {"id": "flamengo", "name": "Flamengo", "short": "FLA", "color": "#ef4545"},
+  {"id": "fluminense", "name": "Fluminense", "short": "FLU", "color": "#48b78a"},
+  {"id": "fortaleza", "name": "Fortaleza", "short": "FOR", "color": "#e84a4a"},
+  {"id": "gremio", "name": "Grêmio", "short": "GRE", "color": "#55a8e8"},
+  {"id": "internacional", "name": "Internacional", "short": "INT", "color": "#e84a4a"},
+  {"id": "palmeiras", "name": "Palmeiras", "short": "PAL", "color": "#43b681"},
+  {"id": "santos", "name": "Santos", "short": "SAN", "color": "#e8edf2"},
+  {"id": "sao-paulo", "name": "São Paulo", "short": "SPFC", "color": "#ef4b4b"},
+  {"id": "vasco", "name": "Vasco da Gama", "short": "VAS", "color": "#e8edf2"},
+  {"id": "vitoria", "name": "Vitória", "short": "VIT", "color": "#e84a4a"}
+]

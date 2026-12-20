@@ -1,0 +1,946 @@
+{
+  "metadata": {
+    "publisher": "Footy Cap",
+    "feed_url": "https://footycap.com/data-feed/",
+    "generated": "2026-12-18",
+    "license": "Free to reuse with a visible link to https://footycap.com. Underlying figures belong to the cited sources.",
+    "coverage": "Brasileirão · Série A",
+    "coverage_note": "Este feed não cobre as Séries B e C. Valores vazios significam não encontrados, não zero.",
+    "last_checked": "2026-12-19T01:50:32+00:00"
+  },
+  "clubs": [
+    {
+      "club_id": "athletico-paranaense",
+      "name": "Athletico Paranaense",
+      "page_url": "https://footycap.com/club/athletico-paranaense/",
+      "metrics": {
+        "total_revenue": {
+          "value": 435900000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 435.9m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Athletico-PR\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 232600000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 232.6m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Athletico-PR\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 8020000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/athletico-paranaense/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ print: “Club Athletico Paranaense (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $8,020,000, or $154,231 per week, not including bonuses.” Exact printed club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo/Palmeiras/Chapecoense fills). Weekly math-checks ($8,020,000/52 ≈ $154,231). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": null,
+          "currency": "BRL",
+          "confidence": "pending",
+          "source": null,
+          "source_url": null,
+          "as_of": null,
+          "notes": "No net-debt figure printed by the club or a cited source was found for this cell (Club Athletico Paranaense demonstrações financeiras 2025 (audited, consolidated balanço and nota 13), as published by Poder360). Footy Cap does not compute net debt. A previous borrowings-minus-cash figure (R$118,905,000) has been removed. Empty means not yet sourced — not zero. Checked 7 Dec 2026.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "atletico-mineiro",
+      "name": "Atlético Mineiro",
+      "page_url": "https://footycap.com/club/atletico-mineiro/",
+      "metrics": {
+        "total_revenue": {
+          "value": 669800000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 669.8m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Atlético-MG SAF\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 466800000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 466.8m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Atlético-MG SAF\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 30045000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/atletico-mineiro/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Clube Atlético Mineiro (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $30,045,000, or $577,788 per week, not including bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 2288000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 2,288m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "bahia",
+      "name": "Bahia",
+      "page_url": "https://footycap.com/club/bahia/",
+      "metrics": {
+        "total_revenue": {
+          "value": 562200000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 562.2m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Bahia SAF\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 393300000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 393.3m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Bahia SAF\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 19230000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/esporte-clube-bahia/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Esporte Clube Bahia (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $19,230,000, or $369,808 per week, not including bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 168000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 168m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "botafogo",
+      "name": "Botafogo",
+      "page_url": "https://footycap.com/club/botafogo/",
+      "metrics": {
+        "total_revenue": {
+          "value": 1388400000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 1,388.4m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Botafogo SAF\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 655000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 655.0m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Botafogo SAF\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 31540000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/botafogo/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Botafogo de Futebol (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $31,540,000, or $606,538 per week, not including bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 2003000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 2,003m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "chapecoense",
+      "name": "Chapecoense",
+      "page_url": "https://footycap.com/club/chapecoense/",
+      "metrics": {
+        "total_revenue": {
+          "value": 33231000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Associação Chapecoense de Futebol — Demonstrações financeiras 2025 (audited), nota 20",
+          "source_url": "https://chapecoense.com/wp-content/uploads/2026/04/Balanco-2025-Parecer-Conselho-Fiscal.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita Líquida total R$33,231k (controladora). FY calendar 2025 (YE 31 Dec 2025), controladora column of nota 20 Composição da Receita Líquida (figures printed in R$ thousands; stored as full reais). Total R$33,231k includes Receita de Negociação de Atletas R$4,408k — no football-ops isolate printed, so football revenue stays empty (no subtraction). FY2025 was a Série B season. USD = BRL × our BRLUSD 0.193872. Not remaining/headroom.",
+          "basis": null
+        },
+        "football_revenue": null,
+        "squad_wages": {
+          "value": 4310000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/chapecoense/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Chapecoense's estimated fixed wages are currently $4,310,000 gross per year, excluding bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": null,
+          "currency": "BRL",
+          "confidence": "pending",
+          "source": null,
+          "source_url": null,
+          "as_of": null,
+          "notes": "No club accounts / Swiss Ramble / Companies House / Deloitte figure isolated net financial debt. Empty means not yet sourced — not zero.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "remo",
+      "name": "Clube do Remo",
+      "page_url": "https://footycap.com/club/remo/",
+      "metrics": {
+        "total_revenue": {
+          "value": 82900000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Clube do Remo — balanço 2025 as reported by Estado do Pará Online (Kaio Rodrigues, 22 May 2026)",
+          "source_url": "https://estadodoparaonline.com/remo-dispara-receitas-e-vive-salto-financeiro-historico/",
+          "as_of": "2025-12-31",
+          "notes": "Receita bruta R$82.9m for 2025 as quoted from the club balanço. Press restatement of the club’s FY2025 balanço (audit status not verified — club PDF returned an error page when previously fetched; same secondary citation path as audited wages). Rounded press figures. FY2025 was a Série B season. USD = BRL × our BRLUSD 0.193872. Not remaining/headroom.",
+          "basis": null
+        },
+        "football_revenue": null,
+        "squad_wages": {
+          "value": 6610000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/remo/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Clube do Remo (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $6,610,000, or $127,115 per week, not including bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": null,
+          "currency": "BRL",
+          "confidence": "pending",
+          "source": null,
+          "source_url": null,
+          "as_of": null,
+          "notes": "No net-debt figure printed by the club or a cited source was found for this cell (Clube do Remo demonstrações financeiras 2025 (audited; balanço and notas 5 and 12), filed with ANRESF). Footy Cap does not compute net debt. A previous borrowings-minus-cash figure (−R$1,370,018) has been removed. Empty means not yet sourced — not zero. Checked 7 Dec 2026.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "corinthians",
+      "name": "Corinthians",
+      "page_url": "https://footycap.com/club/corinthians/",
+      "metrics": {
+        "total_revenue": {
+          "value": 971100000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 971.1m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Corinthians\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 863700000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 863.7m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Corinthians\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 35610000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/corinthians/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Corinthians's estimated fixed wages are currently $35,610,000 gross per year, excluding bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 1538000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 1,538m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here. Arena liabilities excluded (reported in the arena company accounts), per EY.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "coritiba",
+      "name": "Coritiba",
+      "page_url": "https://footycap.com/club/coritiba/",
+      "metrics": {
+        "total_revenue": {
+          "value": 132882524.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Coritiba SAF — Demonstrações contábeis 2025 (audited), DRE + nota 20",
+          "source_url": "https://cdn.fanbase.com.br/fanhub/coritiba/docs/2026/relatorio-balanco-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita Operacional Líquida R$132,882,524 (nota 20 / DRE). FY calendar 2025 (YE 31 Dec 2025), Coritiba SAF audited accounts. Gross operating revenue lines foot to R$138,925,868 before deductions; Receita Operacional Líquida R$132,882,524 after tributos/taxas. INCLUDES Transações de Atletas R$41,408,085 in the gross — no football-ops (ex-transfers) isolate is printed, so football revenue stays empty (no subtraction). FY2025 was a Série B season. USD = BRL × our BRLUSD 0.193872. Not remaining/headroom.",
+          "basis": null
+        },
+        "football_revenue": null,
+        "squad_wages": {
+          "value": 6730000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/coritiba/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ print: “Coritiba FC (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $6,730,000, or $129,423 per week, not including bonuses.” Exact printed club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo/Palmeiras/Chapecoense fills). Weekly math-checks ($6,730,000/52 ≈ $129,423). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": null,
+          "currency": "BRL",
+          "confidence": "pending",
+          "source": null,
+          "source_url": null,
+          "as_of": null,
+          "notes": "No net-debt figure printed by the club or a cited source was found for this cell (Coritiba SAF — Demonstrações contábeis 2025 (audited), balanço patrimonial). Footy Cap does not compute net debt. A previous borrowings-minus-cash figure (R$63,768,177) has been removed. Empty means not yet sourced — not zero. Checked 7 Dec 2026.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "cruzeiro",
+      "name": "Cruzeiro",
+      "page_url": "https://footycap.com/club/cruzeiro/",
+      "metrics": {
+        "total_revenue": {
+          "value": 677200000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 677.2m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Cruzeiro SAF\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 641900000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 641.9m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Cruzeiro SAF\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 35210000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/cruzeiro/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Cruzeiro's estimated fixed wages are currently $35,210,000 gross per year, excluding bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 335000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 335m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "flamengo",
+      "name": "Flamengo",
+      "page_url": "https://footycap.com/club/flamengo/",
+      "metrics": {
+        "total_revenue": {
+          "value": 2089000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "ge — Flamengo balanço 2025 (Redação do ge, 1 Apr 2026); restated Lance! — Flamengo balanço 2025 (Lucas Bayer, 1 Apr 2026) / O Globo — Flamengo balanço 2025 (Lucas Guimarães, 1 Apr 2026)",
+          "source_url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/04/01/balanco-flamengo-atinge-receita-recorde-de-r-2-bilhoes-e-reduz-divida-para-r-174-milhoes-em-2025.ghtml",
+          "as_of": "2025-12-31",
+          "notes": "Receita operacional bruta total (incluindo atletas) R$ 2.089bn calendar 2025 — first time above R$ 2bn. INCLUDES R$ 519m athlete-sale proceeds. For UEFA 70% / football-ops use football revenue (recorrente R$ 1.571bn), not this cell. USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into spend/available/headroom.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 1571000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "ge — Flamengo balanço 2025 (Redação do ge, 1 Apr 2026); breakdown O Globo — Flamengo balanço 2025 (Lucas Guimarães, 1 Apr 2026)",
+          "source_url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/04/01/balanco-flamengo-atinge-receita-recorde-de-r-2-bilhoes-e-reduz-divida-para-r-174-milhoes-em-2025.ghtml",
+          "as_of": "2025-12-31",
+          "notes": "Receita recorrente R$ 1.571bn for calendar 2025 — club/print explicitly excludes athlete transfer negociations (Lance!: 'desconsidera negociações de atletas'). Hung as labelled football-ops / recurring revenue for UEFA-style relevant-revenue work — NOT the R$ 2.089bn gross that includes player sales. O Globo breakdown of the same recurring base: broadcast R$ 612m, commercial R$ 541m, matchday R$ 322m (stored on sibling cells). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not Deloitte FML. Not plusvalenze-inclusive. Not folded into spend/available/headroom.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 60960000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/flamengo/salaries/2026/",
+          "as_of": "2026-09-13",
+          "notes": "Capology FAQ print: “Flamengo’s estimated fixed wages are currently $60,960,000 gross per year, excluding bonuses.” Exact printed club total (estimated excl. bonuses). Indexed snippet 13 Sep 2026; direct fetch Cloudflare (same pattern as Köln/Mainz/Hamburg evening fills). Do not scrape-and-sum roster. Do not hang Jornal do Fla R$495m CD 2026 football-department projection (athletes+staff+image+charges — fan-site restatement) or confuse it with O Globo’s separate R$495m H1 2026 transfer-investment print. ge.globo “cerca de R$ 450 milhões” is approximate — not used. Empty BRL cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 174000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "ge — Flamengo balanço 2025 (Redação do ge, 1 Apr 2026); restated Lance! — Flamengo balanço 2025 (Lucas Bayer, 1 Apr 2026) / O Globo — Flamengo balanço 2025 (Lucas Guimarães, 1 Apr 2026)",
+          "source_url": "https://ge.globo.com/futebol/times/flamengo/noticia/2026/04/01/balanco-flamengo-atinge-receita-recorde-de-r-2-bilhoes-e-reduz-divida-para-r-174-milhoes-em-2025.ghtml",
+          "as_of": "2025-12-31",
+          "notes": "Club balanço calendar-year 2025: dívida operacional líquida / endividamento líquido operacional R$ 174m (2024: R$ 344m, IPCA-updated series in ge). Lance! and O Globo restate the same isolate as dívida líquida / endividamento líquido operacional. Not stadium principal alone. Not player-contract payables. USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into spend, available, remaining, or any league/UEFA headroom.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "fluminense",
+      "name": "Fluminense",
+      "page_url": "https://footycap.com/club/fluminense/",
+      "metrics": {
+        "total_revenue": {
+          "value": 1022400000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 1,022.4m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Fluminense\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 789100000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 789.1m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Fluminense\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 26960000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/fluminense/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Fluminense FC (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $26,960,000, or $518,462 per week, not including bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 824000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 824m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "gremio",
+      "name": "Grêmio",
+      "page_url": "https://footycap.com/club/gremio/",
+      "metrics": {
+        "total_revenue": {
+          "value": 736800000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 736.8m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Grêmio\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 375500000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 375.5m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Grêmio\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 33720000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/gremio/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Gremio's estimated fixed wages are currently $33,720,000 gross per year, excluding bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 733000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 733m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here. Arena liabilities excluded (reported in the arena company accounts), per EY.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "internacional",
+      "name": "Internacional",
+      "page_url": "https://footycap.com/club/internacional/",
+      "metrics": {
+        "total_revenue": {
+          "value": 655500000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 655.5m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Internacional\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 469900000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 469.9m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Internacional\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 23470000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/internacional/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Internacional's estimated fixed wages are currently $23,470,000 gross per year, excluding bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 929000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 929m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "mirassol",
+      "name": "Mirassol",
+      "page_url": "https://footycap.com/club/mirassol/",
+      "metrics": {
+        "total_revenue": {
+          "value": 180000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 180.0m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Mirassol\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 163700000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 163.7m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Mirassol\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 9350000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/mirassol/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Mirassol FC (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $9,350,000, or $179,808 per week, not including bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 0.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 0m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here. EY reports zero net indebtedness for this club.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "palmeiras",
+      "name": "Palmeiras",
+      "page_url": "https://footycap.com/club/palmeiras/",
+      "metrics": {
+        "total_revenue": {
+          "value": 1696400000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 1,696.4m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Palmeiras\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 1094200000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 1,094.2m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Palmeiras\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 45340000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/palmeiras/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ print: “SE Palmeiras (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $45,340,000, or $871,923 per week, not including bonuses.” Corrected 14 Sep 2026 from prior indexed $45,530,000 misread; live Capology snippet confirms $45,340,000 (weekly math-checks). Exact printed club total (estimated excl. bonuses). Direct Capology fetch Cloudflare-blocked. Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 1150000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 1,150m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "bragantino",
+      "name": "Red Bull Bragantino",
+      "page_url": "https://footycap.com/club/bragantino/",
+      "metrics": {
+        "total_revenue": {
+          "value": 637000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 637.0m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Red Bull Bragantino Ltda\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 543000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 543.0m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Red Bull Bragantino Ltda\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 19990000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/red-bull-bragantino/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Red Bull Bragantino (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $19,990,000, or $384,423 per week, not including bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 422000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 422m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "santos",
+      "name": "Santos",
+      "page_url": "https://footycap.com/club/santos/",
+      "metrics": {
+        "total_revenue": {
+          "value": 678500000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 678.5m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Santos\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 489900000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 489.9m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Santos\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 22480000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/santos/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Santos FC (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $22,480,000, or $432,308 per week, not including bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 890000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 890m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "sao-paulo",
+      "name": "São Paulo",
+      "page_url": "https://footycap.com/club/sao-paulo/",
+      "metrics": {
+        "total_revenue": {
+          "value": 1085400000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 1,085.4m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"São Paulo\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 801600000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 801.6m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"São Paulo\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 31460000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/sao-paulo/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “São Paulo FC (Brasileiro) Estimated Total Gross Salaries for the 2026 Season is $31,460,000, or $605,000 per week, not including bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 858000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 858m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "vasco-da-gama",
+      "name": "Vasco da Gama",
+      "page_url": "https://footycap.com/club/vasco-da-gama/",
+      "metrics": {
+        "total_revenue": {
+          "value": 570200000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 570.2m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Vasco da Gama SAF\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 446400000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 446.4m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Vasco da Gama SAF\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 20520000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/vasco-da-gama/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Vasco da Gama's estimated fixed wages are currently $20,520,000 gross per year, excluding bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 665000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 665m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    },
+    {
+      "club_id": "vitoria",
+      "name": "Vitória",
+      "page_url": "https://footycap.com/club/vitoria/",
+      "metrics": {
+        "total_revenue": {
+          "value": 200200000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receita total R$ 200.2m (Sports Value p.24 ranking; includes player-transfer revenue). Sports Value row \"Vitória\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "football_revenue": {
+          "value": 147200000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "Sports Value — \"Finanças TOP 20 clubes brasileiros em 2025\" (May 2026), compiled from each club's audited 2025 demonstrações financeiras",
+          "source_url": "https://www.sportsvalue.com.br/wp-content/uploads/2026/05/Financas-clubes-2025-Publicado-em-maio-de-2026.pdf",
+          "as_of": "2025-12-31",
+          "notes": "Receitas sem transferências (recurring revenue excluding athlete sales) R$ 147.2m (Sports Value pp.66-67) — same basis as Flamengo's recorrente cell. Not the gross total. Sports Value row \"Vitória\", calendar 2025 (FY to 31 Dec 2025). USD = BRL × our BRLUSD 0.193872 (ECB reference EURUSD 1.1662 / EURBRL 6.0153, 2026-08-25). Not folded into available, booked spend, or any cap.",
+          "basis": null
+        },
+        "squad_wages": {
+          "value": 12440000.0,
+          "currency": "USD",
+          "confidence": "estimated",
+          "source": "Capology club page (2026)",
+          "source_url": "https://www.capology.com/club/vitoria/salaries/2026/",
+          "as_of": "2026-09-14",
+          "notes": "Capology FAQ/indexed print: “Vitoria's estimated fixed wages are currently $12,440,000 gross per year, excluding bonuses.” Exact printed 2026 club total (estimated excl. bonuses). Indexed snippet 14 Sep 2026; direct Capology fetch Cloudflare-blocked (same pattern as Flamengo 13 Sep fill). Do not scrape-and-sum roster. Empty BRL not yet sourced cell replaced by Capology’s printed USD. Not statutory accounts.",
+          "basis": null
+        },
+        "audited_wages": null,
+        "net_debt": {
+          "value": 351000000.0,
+          "currency": "BRL",
+          "confidence": "reported",
+          "source": "EY Brasil — Levantamento Financeiro Clubes Brasileiros 2025 (exercício 2025)",
+          "source_url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/pt-br/insights/media-entertainment/documents/ey-brasil-relatorio-financeiro-clubes-2025.pdf",
+          "as_of": "2025-12-31",
+          "notes": "EY \"Endividamento Líquido\" at 31 Dec 2025: R$ 351m, p.39 \"Endividamento por Clube\". EY definition: total liabilities minus (current assets + long-term receivables), which includes tax and labour liabilities; not identical to European net financial debt. Printed by EY, not computed here.",
+          "basis": null
+        }
+      }
+    }
+  ]
+}
